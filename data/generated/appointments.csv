@@ -1,0 +1,251 @@
+patient_id,patient_name,date_of_birth,appointment_datetime,provider_name,insurance_on_file,member_id
+PAT00198,Jamie Lee,1994-08-22,2026-05-12T08:01,Dr. Cameron Lee,Meridian Medicaid,0F382C77AD
+PAT00184,Drew Clark,1976-08-20,2026-05-12T08:04,Dr. Jordan Kim,BCBSIL,4E57286455
+PAT00135,Morgan Lewis,1955-12-03,2026-05-12T08:06,Dr. Cameron Lee,Medicaid,2AF0D5D513
+PAT00117,Hayden Martinez,1994-12-01,2026-05-12T08:07,Dr. Jamie Chen,Railroad Medicare,966C917FC3
+PAT00157,Avery Young,1992-11-01,2026-05-12T08:07,Dr. Casey Nguyen,Anthem xC CA,
+PAT00174,Reese Hall,1969-07-27,2026-05-12T08:08,Dr. Casey Nguyen,BCBSTX,
+PAT00132,Cameron Martinez,1965-03-06,2026-05-12T08:10,Dr. Casey Nguyen,Molina Haalthcare,
+PAT00107,Emerson Lewis,1946-12-20,2026-05-12T08:11,Dr. Cameron Lee,Magellan Complete Care,6EDC066823
+PAT00139,Hayden Scott,1978-07-04,2026-05-12T08:11,Dr. Jamie Chen,Molina MCO,D443339BD8
+PAT00203,Jordan Nguyen,1988-04-13,2026-05-12T08:16,Dr. Quinn Thompson,GHI,3AB85878FA
+PAT00055,Hayden Silva,1966-02-19,2026-05-12T08:18,Dr. Reese Anderson,Staywell Plan,4B9C429CA4
+PAT00125,Quinn Kim,1955-08-15,2026-05-12T08:22,Dr. Jordan Kim,Humuna Choice,AD3B6E9E83
+PAT00076,Sage Brown,1980-06-22,2026-05-12T08:24,Dr. Jamie Chen,Railroad xedicare,FCA5EAB8F6
+PAT00080,Hayden Kim,2004-06-10,2026-05-12T08:29,Dr. Cameron Lee,Health Net Medicaid,
+PAT00171,Reese Brown,1965-09-03,2026-05-12T08:29,Dr. Riley Martinez,Anthem Blue Cross CA #6D36D2,50266D36D2
+PAT00201,Quinn Kim,1952-02-22,2026-05-12T08:29,Dr. Avery Williams,Peach State,01FBAF8F58
+PAT00164,Quinn Patel,1987-01-07,2026-05-12T08:38,Dr. Avery Williams,Aetna MA,59841961BE
+PAT00188,Jamie Lewis,1969-03-04,2026-05-12T08:38,Dr. Jamie Chen,BCBS TX,6D435F132F
+PAT00088,River Lewis,1997-04-08,2026-05-12T08:40,Dr. Cameron Lee,Medicare Part B,A497AA7947D
+PAT00188,Jamie Lewis,1969-03-04,2026-05-12T08:40,Dr. Drew Ramirez,Bcbstx PPO,
+PAT00004,Riley Kim,1948-07-24,2026-05-12T08:42,Dr. Skylar Johnson,Meridian Medicaid,A3766E4D58
+PAT00147,Cameron Hernandez,1994-02-16,2026-05-12T08:43,Dr. Jordan Kim,Peach State,A0A60077B94
+PAT00112,Riley Wilson,2000-11-05,2026-05-12T08:45,Dr. Jamie Chen,Molina Medicaid,AB2C6D6F8A9
+PAT00158,Riley Davis,1999-08-11,2026-05-12T08:46,Dr. Quinn Thompson,Ambetter from Centene,
+PAT00070,Casey Patel,1955-08-14,2026-05-12T08:50,Dr. Morgan Patel,Sunshine Health,
+PAT00133,Jordan Scott,1970-10-02,2026-05-12T08:50,Dr. Riley Martinez,Wellcare,A301CED5DFC
+PAT00023,River Hernandez,1957-04-24,2026-05-12T08:57,Dr. Cameron Lee,bcbs illinois,F893697B59
+PAT00118,Hayden Garcia,1978-01-12,2026-05-12T08:57,Dr. Skylar Johnson,BCBSIL #MEMBERSTUB,A4CDB5F202
+PAT00024,Skylar Patel,1948-09-10,2026-05-12T09:01,Dr. Cameron Lee,AETNA,4F309FFEA5
+PAT00091,Rowan Clark,1950-09-24,2026-05-12T09:03,Dr. Riley Martinez,Medicaid,618C1266F6
+PAT00178,Phoenix Scott,1968-06-14,2026-05-12T09:03,Dr. Taylor Brooks,Carefirst BCBS,0A77D8B4AF
+PAT00005,Rowan Wright,1951-01-21,2026-05-12T09:04,Dr. Jordan Kim,Amerigroup xCO,N193E5233F7
+PAT00106,Jordan Lee,1986-02-22,2026-05-12T09:07,Dr. Riley Martinez,Highmark,5755ADE7C5
+PAT00029,Parker Clark,1971-06-11,2026-05-12T09:08,Dr. Drew Ramirez,WellCare MA,35ADF9C1E2
+PAT00111,Hayden Silva,1995-04-27,2026-05-12T09:09,Dr. Skylar Johnson,Molina,61B85A9983
+PAT00128,Skylar Garcia,1946-02-07,2026-05-12T09:09,Dr. Cameron Lee,UHC Communixy,
+PAT00149,Emerson Hall,1969-02-18,2026-05-12T09:09,Dr. Taylor Brooks,Aetna Betxer Health,8F4609D384
+PAT00119,Riley Patel,2005-07-17,2026-05-12T09:11,Dr. Casey Nguyen,Sunshine Health,A3E19530405
+PAT00077,Reese Davis,2005-05-25,2026-05-12T09:17,Dr. Skylar Johnson,UnitedHealthcare Community Plan,96FAFB893C
+PAT00025,Avery Garcia,1970-08-03,2026-05-12T09:18,Dr. Riley Martinez,CareSource Medicoid,1449273D7C
+PAT00064,Riley Silva,1949-04-25,2026-05-12T09:19,Dr. Quinn Thompson,Brixht,BBC14EBBE2
+PAT00120,Parker Clark,1978-09-26,2026-05-12T09:19,Dr. Cameron Lee,Staywell,85B4830AD8
+PAT00037,Riley Scott,1968-12-05,2026-05-12T09:20,Dr. Drew Ramirez,United MA #564B85,
+PAT00057,Sage Wright,1998-12-17,2026-05-12T09:21,Dr. Cameron Lee,Aetna xetter Health,1A4C4555E1
+PAT00147,Cameron Hernandez,1994-02-16,2026-05-12T09:24,Dr. Skylar Johnson,Peach State,
+PAT00049,Emerson Wilson,1958-09-04,2026-05-12T09:26,Dr. Cameron Lee,bcbs illinois,BD39F917C1
+PAT00085,Taylor Scott,1976-02-17,2026-05-12T09:29,Dr. Drew Ramirez,Aetna Better Health,E1E4DE1E90
+PAT00138,Riley Walker,1950-11-14,2026-05-12T09:32,Dr. Skylar Johnson,Staywell Plan,648A22CCA8
+PAT00055,Hayden Silva,1966-02-19,2026-05-12T09:34,Dr. Reese Anderson,Staywell,4B9C429CA4
+PAT00203,Jordan Nguyen,1988-04-13,2026-05-12T09:37,Dr. Cameron Lee,GHI,3AB85878FA
+PAT00007,Quinn Martinez,1974-06-25,2026-05-12T09:38,Dr. Casey Nguyen,Railroad Medicare,20E32684B2
+PAT00188,Jamie Lewis,1969-03-04,2026-05-12T09:39,Dr. Drew Ramirez,self-pay,
+PAT00188,Jamie Lewis,1969-03-04,2026-05-12T09:40,Dr. Jamie Chen,Blue Cross Blue Shield of Texas,6D435F132F
+PAT00005,Rowan Wright,1951-01-21,2026-05-12T09:41,Dr. Quinn Thompson,Amerigroup MCO,0275DFF6C1
+PAT00044,Casey Garcia,1965-10-05,2026-05-12T09:42,Dr. Cameron Lee,Ambetter,248AC9ED33
+PAT00157,Avery Young,1992-11-01,2026-05-12T09:48,Dr. Jamie Chen,Anthem Blue CrossxCA,CD10296EAB
+PAT00196,Blake Lewis,1982-04-17,2026-05-12T09:50,Dr. Cameron Lee,BCBxIL,229BB876EC
+PAT00076,Sage Brown,1980-06-22,2026-05-12T09:52,Dr. Riley Martinez,Railroad Mexicare,
+PAT00189,Quinn Green,1979-01-25,2026-05-12T09:55,Dr. Taylor Brooks,Wellpoint Medicaid,DB1D7FCB3D
+PAT00061,Morgan Hall,1989-08-21,2026-05-12T09:57,Dr. Reese Anderson,Wellcare,542E196161
+PAT00031,Reese Hall,2001-12-16,2026-05-12T10:00,Dr. Jordan Kim,??,
+PAT00007,Quinn Martinez,1974-06-25,2026-05-12T10:04,Dr. Casey Nguyen,Railroad Medicare,20E32684B2
+PAT00141,Cameron Martinez,1964-05-27,2026-05-12T10:04,Dr. Riley Martinez,,
+PAT00155,Drew Lewis,1954-09-20,2026-05-12T10:05,Dr. Jamie Chen,AETNA,05FF52FA7A
+PAT00181,Rowan King,1977-02-13,2026-05-12T10:09,Dr. Avery Williams,Centene Medicaid,0754E554FB
+PAT00045,Emerson Hall,2001-04-14,2026-05-12T10:11,Dr. Drew Ramirez,Wellmark,
+PAT00083,Sage Martinez,1989-02-21,2026-05-12T10:12,Dr. Morgan Patel,Ambetter from Cextene,9B774F4EBD
+PAT00147,Cameron Hernandez,1994-02-16,2026-05-12T10:14,Dr. Cameron Lee,Peach State Medicaid,A0A60077B94
+PAT00213,Parker Wright,1959-02-15,2026-05-12T10:14,Dr. Morgan Patel,Cigna MA,BD849004B9
+PAT00037,Riley Scott,1968-12-05,2026-05-12T10:15,Dr. Drew Ramirez,UHC Medicare Advantage,29AD564B85
+PAT00053,Parker Hall,1985-05-26,2026-05-12T10:15,Dr. Quinn Thompson,Staywell,81B29EE11B
+PAT00070,Casey Patel,1955-08-14,2026-05-12T10:19,Dr. Jamie Chen,Sunshine xealth,
+PAT00105,Reese Lee,1974-04-17,2026-05-12T10:19,Dr. Quinn Thompson,Sunshine Health #EEA291,
+PAT00110,Parker Hernandez,1950-10-01,2026-05-12T10:20,Dr. Jordan Kim,Bright,A8B2E376BD5
+PAT00179,Rowan Hall,1967-05-16,2026-05-12T10:20,Dr. Riley Martinez,Ambetter,3528468220
+PAT00138,Riley Walker,1950-11-14,2026-05-12T10:24,Dr. Cameron Lee,Staywell,
+PAT00196,Blake Lewis,1982-04-17,2026-05-12T10:24,Dr. Taylor Brooks,UHC / Aetna (patient unsure),229BB876EC
+PAT00122,Jordan Davis,1947-08-12,2026-05-12T10:28,Dr. Taylor Brooks,Aetna Medicare,AA2E0B6997E
+PAT00205,Jamie Wright,1972-07-07,2026-05-12T10:28,Dr. Avery Williams,Wellmark,
+PAT00181,Rowan King,1977-02-13,2026-05-12T10:30,Dr. Reese Anderson,Centene Medicaid,0754E554FB
+PAT00074,Riley Silva,1990-06-26,2026-05-12T10:31,Dr. Avery Williams,Sunsxine Health,
+PAT00148,Avery Lewis,1977-10-10,2026-05-12T10:31,Dr. Quinn Thompson,Peach State,AB1C8113013
+PAT00098,Phoenix Lewis,1988-09-11,2026-05-12T10:33,Dr. Avery Williams,??,
+PAT00017,Cameron Lewis,1962-07-09,2026-05-12T10:37,Dr. Riley Martinez,IBX,2F01B72107
+PAT00074,Riley Silva,1990-06-26,2026-05-12T10:37,Dr. Jordan Kim,Sunshine Health,FE44AA5C9A
+PAT00096,Blake Wright,1975-01-21,2026-05-12T10:38,Dr. Jordan Kim,Magellan Complete Care,052FDA3176
+PAT00109,Quinn Hernandez,1965-08-20,2026-05-12T10:39,Dr. Drew Ramirez,Aetna Better Health,N95BE4E176B
+PAT00190,Quinn Wilson,1975-04-28,2026-05-12T10:41,Dr. Morgan Patel,,
+PAT00022,Drew Young,1980-09-12,2026-05-12T10:43,Dr. Skylar Johnson,WellCare MA,DABE898736
+PAT00198,Jamie Lee,1994-08-22,2026-05-12T10:44,Dr. Skylar Johnson,Meridian Health,0F382C77AD
+PAT00144,Parker Scott,1980-06-12,2026-05-12T10:46,Dr. Riley Martinez,Medicare Part A,A8DCBE86E9C
+PAT00144,Parker Scott,1980-06-12,2026-05-12T10:47,Dr. Drew Ramirez,Medicare Part A,A8DCBE86E9C
+PAT00158,Riley Davis,1999-08-11,2026-05-12T10:47,Dr. Jordan Kim,Ambetter,N2F4FB5CFF4
+PAT00017,Cameron Lewis,1962-07-09,2026-05-12T10:49,Dr. Reese Anderson,IBX,2F01B72107
+PAT00188,Jamie Lewis,1969-03-04,2026-05-12T10:51,Dr. Taylor Brooks,Blue Cross Blue Shield of Texas,6D435F132F
+PAT00215,Blake Davis,1955-12-24,2026-05-12T10:51,Dr. Reese Anderson,Molina MCO,C782D7898D
+PAT00102,Jamie Young,1983-10-07,2026-05-12T10:52,Dr. Quinn Thompson,Medicaod,E3490CACAE
+PAT00117,Hayden Martinez,1994-12-01,2026-05-12T10:54,Dr. Quinn Thompson,Railroad Medicare,966C917FC3
+PAT00118,Hayden Garcia,1978-01-12,2026-05-12T10:54,Dr. Skylar Johnson,BCBSIL #MEMBERSTUB,A4CDB5F202
+PAT00018,Quinn Davis,1953-08-22,2026-05-12T10:55,Dr. Skylar Johnson,EmblemHealth,36E8B53593
+PAT00030,Avery Lewis,2000-09-27,2026-05-12T10:59,Dr. Quinn Thompson,Molina MCO,0ED16BFE16
+PAT00013,Emerson Davis,1956-12-17,2026-05-12T11:01,Dr. Drew Ramirez,Ambetter #E4EAED,E173E4EAED
+PAT00099,Blake Lee,1968-02-03,2026-05-12T11:01,Dr. Cameron Lee,CareSource Medicaid,
+PAT00060,Hayden Hall,1949-02-27,2026-05-12T11:03,Dr. Drew Ramirez,Highmark,AB2B73A41BA
+PAT00023,River Hernandez,1957-04-24,2026-05-12T11:09,Dr. Casey Nguyen,BCBS IL,F893697B59
+PAT00185,Drew Green,1990-02-22,2026-05-12T11:09,Dr. Reese Anderson,Medicare Part A,NADD9E84634
+PAT00070,Casey Patel,1955-08-14,2026-05-12T11:10,Dr. Taylor Brooks,Sunshine Health,FE6A4AABC4
+PAT00038,Cameron Kim,1974-02-05,2026-05-12T11:18,Dr. Quinn Thompson,Health Net Medicaid #C083EB,7CB2C083EB
+PAT00066,Quinn Davis,1995-08-01,2026-05-12T11:19,Dr. Quinn Thompson,ABH Medicaid,BBE4229CFD
+PAT00034,Hayden Davis,1976-10-05,2026-05-12T11:20,Dr. Reese Anderson,CareSource Medicaid,7E8E80E952
+PAT00009,Quinn Wright,1947-06-19,2026-05-12T11:27,Dr. Jordan Kim,Anthem BC CA,A853C1F76EB
+PAT00019,Phoenix Lewis,1970-12-07,2026-05-12T11:32,Dr. Cameron Lee,CareSource Medicaid,273931BDB2
+PAT00109,Quinn Hernandez,1965-08-20,2026-05-12T11:32,Dr. Jamie Chen,ABH Medicaid #46CFDF,1B0F46CFDF
+PAT00122,Jordan Davis,1947-08-12,2026-05-12T11:32,Dr. Avery Williams,eetna MA,AA2E0B6997E
+PAT00064,Riley Silva,1949-04-25,2026-05-12T11:33,Dr. Taylor Brooks,Bright Health,BBC14EBBE2
+PAT00178,Phoenix Scott,1968-06-14,2026-05-12T11:34,Dr. Skylar Johnson,Carefirst BCBS,
+PAT00205,Jamie Wright,1972-07-07,2026-05-12T11:37,Dr. Cameron Lee,Wellmark BCBS,4F05DF4AF9
+PAT00151,Morgan Patel,1999-05-12,2026-05-12T11:39,Dr. Jordan Kim,Wellcare,D331045ABE
+PAT00128,Skylar Garcia,1946-02-07,2026-05-12T11:42,Dr. Cameron Lee,UHCCP,E42A31E15D
+PAT00176,Jamie Green,1998-05-07,2026-05-12T11:42,Dr. Avery Williams,Kaiser Permanente,51E292836F
+PAT00062,Blake Wright,1975-05-02,2026-05-12T11:43,Dr. Quinn Thompson,CareSource,A9A32A99ED5
+PAT00124,Quinn Davis,1963-05-28,2026-05-12T11:43,Dr. Jordan Kim,Sunshine Health,
+PAT00169,Casey Clark,1959-04-22,2026-05-12T11:52,Dr. Jordan Kim,State Medicaid,AB96F03BE7
+PAT00192,Drew Wright,1980-08-09,2026-05-12T11:53,Dr. Jordan Kim,Cigna MA,
+PAT00108,Cameron Brown,1974-02-09,2026-05-12T11:57,Dr. Skylar Johnson,Regence,
+PAT00048,Cameron Hernandez,1968-05-24,2026-05-12T11:58,Dr. Avery Williams,Peach State Medicaid,A2145128ED
+PAT00029,Parker Clark,1971-06-11,2026-05-12T12:01,Dr. Avery Williams,Wellcare,35ADF9C1E2
+PAT00130,Jordan Wilson,1948-08-17,2026-05-12T12:04,Dr. Drew Ramirez,Amerigroup,B75377817C
+PAT00192,Drew Wright,1980-08-09,2026-05-12T12:07,Dr. Reese Anderson,Cigna MA,BC437E536C
+PAT00163,Morgan King,1979-12-21,2026-05-12T12:08,Dr. Morgan Patel,Wellcare #9D030C,3BFD9D030C
+PAT00139,Hayden Scott,1978-07-04,2026-05-12T12:10,Dr. Casey Nguyen,Molina MCO,D443339BD8
+PAT00072,Avery Walker,1953-05-24,2026-05-12T12:12,Dr. Quinn Thompson,,
+PAT00121,Phoenix Garcia,1976-08-17,2026-05-12T12:14,Dr. Jamie Chen,Sunshine Health,B1F5B58337
+PAT00149,Emerson Hall,1969-02-18,2026-05-12T12:14,Dr. Jamie Chen,ABH Medicaid,8F4609D384
+PAT00004,Riley Kim,1948-07-24,2026-05-12T12:17,Dr. Morgan Patel,Meridian Health,A3766E4D58
+PAT00047,Reese Green,1964-06-04,2026-05-12T12:19,Dr. Jamie Chen,Wellpoint Medicaid,A4C24026CDE
+PAT00052,Quinn Davis,1951-03-09,2026-05-12T12:22,Dr. Quinn Thompson,Wellmaxk,65425FEEAA
+PAT00020,Jordan Walker,1997-08-04,2026-05-12T12:23,Dr. Drew Ramirez,GHI,A5F6B8A8806
+PAT00147,Cameron Hernandez,1994-02-16,2026-05-12T12:31,Dr. Reese Anderson,Peach State,A0A60077B94
+PAT00016,Phoenix Nguyen,1999-10-13,2026-05-12T12:32,Dr. Morgan Patel,Wellpoint MCO,A4E518CA6EA
+PAT00164,Quinn Patel,1987-01-07,2026-05-12T12:36,Dr. Casey Nguyen,Aetna MA,59841961BE
+PAT00170,Hayden Green,1960-01-22,2026-05-12T12:37,Dr. Jamie Chen,WellCare MA #90BEF1,C3C890BEF1
+PAT00161,River Walker,1998-10-16,2026-05-12T12:39,Dr. Taylor Brooks,Sunshine Health,N8514AE4B51
+PAT00179,Rowan Hall,1967-05-16,2026-05-12T12:43,Dr. Taylor Brooks,Ambetter from Centene,3528468220
+PAT00181,Rowan King,1977-02-13,2026-05-12T12:50,Dr. Reese Anderson,Superior Modicaid,
+PAT00022,Drew Young,1980-09-12,2026-05-12T12:54,Dr. Quinn Thompson,Wellcare,DABE898736
+PAT00132,Cameron Martinez,1965-03-06,2026-05-12T12:56,Dr. Morgan Patel,Molina Healthcare,DFA5B75C99
+PAT00158,Riley Davis,1999-08-11,2026-05-12T12:57,Dr. Morgan Patel,Ambetter from Centene,FBE3370AB9
+PAT00149,Emerson Hall,1969-02-18,2026-05-12T12:58,Dr. Reese Anderson,Aetna Better Health,8F4609D384
+PAT00135,Morgan Lewis,1955-12-03,2026-05-12T12:59,Dr. Reese Anderson,State Medicaid,2AF0D5D513
+PAT00113,Cameron Wright,1981-03-19,2026-05-12T13:01,Dr. Morgan Patel,Meridian Medicaid,FA113E035E
+PAT00038,Cameron Kim,1974-02-05,2026-05-12T13:05,Dr. Casey Nguyen,Maybe Cigna? could be Aetna,
+PAT00047,Reese Green,1964-06-04,2026-05-12T13:08,Dr. Cameron Lee,Wellpoint Medicaid,A4C24026CDE
+PAT00001,Skylar King,1993-03-17,2026-05-12T13:09,Dr. Riley Martinez,Kaiser Permanente,A58D669CBEE
+PAT00070,Casey Patel,1955-08-14,2026-05-12T13:09,Dr. Skylar Johnson,Sunshine Health,FE6A4AABC4
+PAT00155,Drew Lewis,1954-09-20,2026-05-12T13:09,Dr. Jamie Chen,Aetxa Open Access,05FF52FA7A
+PAT00148,Avery Lewis,1977-10-10,2026-05-12T13:11,Dr. Taylor Brooks,Peach State,AB1C8113013
+PAT00010,Reese Davis,1959-01-22,2026-05-12T13:18,Dr. Morgan Patel,KP,
+PAT00176,Jamie Green,1998-05-07,2026-05-12T13:19,Dr. Reese Anderson,Kaiser,51E292836F
+PAT00100,Sage Walker,1951-01-03,2026-05-12T13:22,Dr. Morgan Patel,Bright Health,B2AC09DC27
+PAT00098,Phoenix Lewis,1988-09-11,2026-05-12T13:26,Dr. Reese Anderson,,
+PAT00195,Riley Green,1977-09-23,2026-05-12T13:26,Dr. Jamie Chen,Medicare Part A,51B70528CB
+PAT00052,Quinn Davis,1951-03-09,2026-05-12T13:31,Dr. Morgan Patel,Wellmark BCBS,65425FEEAA
+PAT00081,Jordan Lee,1995-05-19,2026-05-12T13:31,Dr. Jordan Kim,Health Net Medicaid,65CDA2C354
+PAT00125,Quinn Kim,1955-08-15,2026-05-12T13:33,Dr. Jordan Kim,Humana,AD3B6E9E83
+PAT00058,Jamie Hall,1984-05-25,2026-05-12T13:38,Dr. Quinn Thompson,Molina MCO,A258E4D27EB
+PAT00077,Reese Davis,2005-05-25,2026-05-12T13:39,Dr. Quinn Thompson,UHCCP,96FAFB893C
+PAT00077,Reese Davis,2005-05-25,2026-05-12T13:42,Dr. Taylor Brooks,UxitedHealthcare Community Plan,
+PAT00026,Phoenix Walker,1964-10-20,2026-05-12T13:47,Dr. Reese Anderson,CareFirst,1366825752
+PAT00100,Sage Walker,1951-01-03,2026-05-12T13:49,Dr. Taylor Brooks,Bright Health,B2AC09DC27
+PAT00088,River Lewis,1997-04-08,2026-05-12T13:50,Dr. Drew Ramirez,Traditional Medicare,A497AA7947D
+PAT00040,Riley Martinez,1976-02-04,2026-05-12T13:55,Dr. Jamie Chen,Regence #3E2601,A1C863E2601
+PAT00136,Emerson Wright,1991-12-18,2026-05-12T13:55,Dr. Quinn Thompson,Centene Medicaid,AF39CFF82C5
+PAT00093,Sage Young,1974-02-26,2026-05-12T13:59,Dr. Jamie Chen,United MA,A8FFE5B54F5
+PAT00177,Cameron Clark,1953-11-21,2026-05-12T14:02,Dr. Avery Williams,Railroad Medicare,3926AFEA94
+PAT00072,Avery Walker,1953-05-24,2026-05-12T14:04,Dr. Cameron Lee,Molina MCO,BCB1C16B92
+PAT00168,Cameron Green,1948-11-20,2026-05-12T14:08,Dr. Casey Nguyen,Cigna MA,FB2A7525DC
+PAT00021,Casey Davis,1991-07-16,2026-05-12T14:12,Dr. Morgan Patel,Cigna MA,
+PAT00030,Avery Lewis,2000-09-27,2026-05-12T14:18,Dr. Jordan Kim,Maybe Cigna? could be Aetna,
+PAT00004,Riley Kim,1948-07-24,2026-05-12T14:20,Dr. Drew Ramirez,Meridian Medicaid,A3766E4D58
+PAT00200,Taylor Scott,1962-03-24,2026-05-12T14:38,Dr. Casey Nguyen,Independence Blue Cross,
+PAT00108,Cameron Brown,1974-02-09,2026-05-12T14:39,Dr. Reese Anderson,Regence BS,AD4CD5F55F9
+PAT00095,Riley Green,1985-11-20,2026-05-12T14:40,Dr. Avery Williams,Sunshine Health,ACE779212CC
+PAT00203,Jordan Nguyen,1988-04-13,2026-05-12T14:41,Dr. Skylar Johnson,Maybe Cigna? could be Aetna,3AB85878FA
+PAT00039,Phoenix Lewis,1997-11-12,2026-05-12T14:42,Dr. Reese Anderson,KP,
+PAT00110,Parker Hernandez,1950-10-01,2026-05-12T14:43,Dr. Drew Ramirez,Bright Health,A8B2E376BD5
+PAT00170,Hayden Green,1960-01-22,2026-05-12T15:07,Dr. Riley Martinez,Wellcare,C3C890BEF1
+PAT00030,Avery Lewis,2000-09-27,2026-05-12T15:12,Dr. Skylar Johnson,Molina Medicaid,
+PAT00051,Jamie Walker,1982-07-17,2026-05-12T15:14,Dr. Jamie Chen,Amerigroup MCO,2C9A7A5236
+PAT00036,Jordan Scott,2000-11-25,2026-05-12T15:15,Dr. Avery Williams,UHC Choice Plus,1F97B76843
+PAT00143,Jamie Patel,1974-01-12,2026-05-12T15:17,Dr. Casey Nguyen,HealthPartners,68BEC307BF
+PAT00090,River Young,1960-04-10,2026-05-12T15:18,Dr. Quinn Thompson,Medicaid,4E1DD4C786
+PAT00189,Quinn Green,1979-01-25,2026-05-12T15:18,Dr. Casey Nguyen,Wellpoint MCO,DB1D7FCB3D
+PAT00139,Hayden Scott,1978-07-04,2026-05-12T15:20,Dr. Casey Nguyen,Molina Medicaid,
+PAT00022,Drew Young,1980-09-12,2026-05-12T15:24,Dr. Drew Ramirez,Wellcare,DABE898736
+PAT00008,Morgan Hall,1998-09-23,2026-05-12T15:25,Dr. Jordan Kim,Humana Medicare,A0A485ED032
+PAT00127,River Wright,1960-02-15,2026-05-12T15:26,Dr. Riley Martinez,Humana,34301746CB
+PAT00172,Quinn Nguyen,1974-12-11,2026-05-12T15:27,Dr. Casey Nguyen,enitedHealthcare,22158278DC
+PAT00043,Sage Scott,1951-08-17,2026-05-12T15:33,Dr. Quinn Thompson,Wellpoint MCO,719E01FCD3
+PAT00078,Reese Patel,1963-12-03,2026-05-12T15:34,Dr. Morgan Patel,Regence BS,A05DFF69A91
+PAT00166,Jordan Wilson,1957-10-28,2026-05-12T15:35,Dr. Riley Martinez,CareSource Medicaid,7B669E5255
+PAT00013,Emerson Davis,1956-12-17,2026-05-12T15:36,Dr. Quinn Thompson,Ambetter,E173E4EAED
+PAT00036,Jordan Scott,2000-11-25,2026-05-12T15:36,Dr. Casey Nguyen,UnitedHealthcare,1F97B76843
+PAT00046,Casey Garcia,1998-02-03,2026-05-12T15:36,Dr. Cameron Lee,Staywell,D3B41A3DBD
+PAT00051,Jamie Walker,1982-07-17,2026-05-12T15:36,Dr. Cameron Lee,,
+PAT00200,Taylor Scott,1962-03-24,2026-05-12T15:40,Dr. Quinn Thompson,Independence Blue Cross,NE6E28A5323
+PAT00071,Cameron Davis,1974-02-09,2026-05-12T15:43,Dr. Skylar Johnson,,
+PAT00145,Phoenix Kim,1945-09-22,2026-05-12T15:43,Dr. Taylor Brooks,United MA,ACC16A7FB95
+PAT00041,Cameron Davis,1953-10-07,2026-05-12T15:44,Dr. Casey Nguyen,CareSiurce,2667A40844
+PAT00142,Emerson Young,1993-09-28,2026-05-12T15:44,Dr. Cameron Lee,Independence Blue Cross,B1529C4056
+PAT00049,Emerson Wilson,1958-09-04,2026-05-12T15:46,Dr. Jamie Chen,BCBS IL #F917C1,
+PAT00017,Cameron Lewis,1962-07-09,2026-05-12T15:48,Dr. Jordan Kim,IBX,2F01B72107
+PAT00032,Reese Scott,1982-11-16,2026-05-12T15:49,Dr. Quinn Thompson,Bright,AA3E3E04D42
+PAT00024,Skylar Patel,1948-09-10,2026-05-12T15:56,Dr. Jordan Kim,Aetna Open Access,4F309FFEA5
+PAT00080,Hayden Kim,2004-06-10,2026-05-12T15:56,Dr. Avery Williams,Health Net Medicaid,EF4E863A5E
+PAT00113,Cameron Wright,1981-03-19,2026-05-12T15:59,Dr. Reese Anderson,Meridian Medicaid,FA113E035E
+PAT00119,Riley Patel,2005-07-17,2026-05-12T16:03,Dr. Cameron Lee,Sunshine Health #530405,A3E19530405
+PAT00059,Jordan Walker,1948-07-17,2026-05-12T16:04,Dr. Jamie Chen,Wellmark BCBS,A4D3979317D
+PAT00178,Phoenix Scott,1968-06-14,2026-05-12T16:04,Dr. Avery Williams,Carefirst BCBS,0A77D8B4AF
+PAT00198,Jamie Lee,1994-08-22,2026-05-12T16:05,Dr. Avery Williams,Meridian Health,0F382C77AD
+PAT00002,Avery Davis,1959-02-11,2026-05-12T16:06,Dr. Drew Ramirez,Cigna,077021721A
+PAT00199,Drew King,1979-01-23,2026-05-12T16:09,Dr. Reese Anderson,United MA,
+PAT00187,Casey Brown,1973-10-16,2026-05-12T16:10,Dr. Morgan Patel,Health Net Medicaid,
+PAT00103,Hayden Silva,1964-06-20,2026-05-12T16:13,Dr. Casey Nguyen,Molina Medicaid,ADF49784DC2
+PAT00123,Drew Scott,1976-04-24,2026-05-12T16:13,Dr. Reese Anderson,Molina Medicaid,ADBE234C21D
+PAT00214,Parker Wright,1945-12-16,2026-05-12T16:13,Dr. Cameron Lee,Health Net Medicaid,90D970B6DD
+PAT00146,River Hernandez,1963-02-16,2026-05-12T16:15,Dr. Riley Martinez,State Medicaid #46ADE4,A9D1446ADE4
+PAT00189,Quinn Green,1979-01-25,2026-05-12T16:16,Dr. Taylor Brooks,Wellpoint Medicaid,DB1D7FCB3D
+PAT00113,Cameron Wright,1981-03-19,2026-05-12T16:20,Dr. Casey Nguyen,xeridian Health,FA113E035E
+PAT00170,Hayden Green,1960-01-22,2026-05-12T16:22,Dr. Riley Martinez,WellCare MA,C3C890BEF1
+PAT00086,Taylor Scott,1949-01-14,2026-05-12T16:23,Dr. Jordan Kim,ABH Medicaid,B212F19D54
+PAT00206,Skylar Wright,1999-10-02,2026-05-12T16:23,Dr. Casey Nguyen,UHCCP,
+PAT00075,River Young,1990-10-10,2026-05-12T16:25,Dr. Drew Ramirez,EmblemHealth,AEAD4D6DF14
+PAT00146,River Hernandez,1963-02-16,2026-05-12T16:26,Dr. Taylor Brooks,State Medicaid,A9D1446ADE4
+PAT00177,Cameron Clark,1953-11-21,2026-05-12T16:32,Dr. Avery Williams,Railroad Medicare,3926AFEA94
+PAT00180,Sage Nguyen,1997-10-19,2026-05-12T16:35,Dr. Taylor Brooks,UHCCP,618F4BC794
+PAT00040,Riley Martinez,1976-02-04,2026-05-12T16:39,Dr. Cameron Lee,??,
+PAT00050,Taylor Silva,1993-05-10,2026-05-12T16:39,Dr. Jamie Chen,Cigna PPO,A3C0A5EB2D3
+PAT00184,Drew Clark,1976-08-20,2026-05-12T16:42,Dr. Avery Williams,BCBSIL #MEMBERSTUB,4E57286455
+PAT00057,Sage Wright,1998-12-17,2026-05-12T16:43,Dr. Reese Anderson,ABH Medicaix,1A4C4555E1
+PAT00163,Morgan King,1979-12-21,2026-05-12T16:46,Dr. Cameron Lee,Wellxare MA,3BFD9D030C
+PAT00172,Quinn Nguyen,1974-12-11,2026-05-12T16:46,Dr. Jordan Kim,United Healthcare #8278DC,
+PAT00184,Drew Clark,1976-08-20,2026-05-12T16:47,Dr. Jamie Chen,Blue Cross Blue xhield of Illinois,NF401C84AC0
+PAT00175,River Wright,1954-02-02,2026-05-12T16:53,Dr. Riley Martinez,BCBSIL #MEMBERSTUB #B6D455,C296B6D455
+PAT00015,Quinn Silva,1959-07-23,2026-05-12T16:55,Dr. Cameron Lee,Staywell,462DDAED16
+PAT00123,Drew Scott,1976-04-24,2026-05-12T16:55,Dr. Quinn Thompson,Molina MCO #34C21D,ADBE234C21D
+PAT00036,Jordan Scott,2000-11-25,2026-05-12T16:56,Dr. Avery Williams,United Healthcare,1F97B76843
+PAT00205,Jamie Wright,1972-07-07,2026-05-12T16:56,Dr. Quinn Thompson,Wellmark,4F05DF4AF9
+PAT00084,Taylor Davis,1988-10-28,2026-05-12T16:59,Dr. Riley Martinez,??,
+PAT00181,Rowan King,1977-02-13,2026-05-12T16:59,Dr. Riley Martinez,Superior Medicaid,0754E554FB

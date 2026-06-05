@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eligibility-triage"
+version = "0.1.0"
+description = "Synthetic insurance eligibility triage fixtures and pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+    "rapidfuzz>=3.0",
+    "openai>=1.40",
+    "streamlit>=1.28",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+generate-fixtures = "eligibility_triage.simulator:main_cli"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

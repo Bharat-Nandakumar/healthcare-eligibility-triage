@@ -1,0 +1,41 @@
+payer_name,payer_code,plan_type,high_turnover
+Aetna Better Health Medicaid,AETNA_BH_MCD,Medicaid,true
+Aetna Commercial,AETNA_COMM,Commercial,false
+Aetna Medicare Advantage,AETNA_MA,Medicare Advantage,false
+Ambetter Marketplace,AMBETTER,Commercial,false
+Amerigroup Medicaid Managed Care,AMERIGROUP_MCD,Medicaid,true
+Anthem Blue Cross California,ANTHEM_CA,Commercial,false
+Blue Cross Blue Shield of Illinois,BCBS_IL,Commercial,true
+Blue Cross Blue Shield of Texas,BCBS_TX,Commercial,true
+Bright Health,BRIGHT,Commercial,false
+CareFirst BlueCross BlueShield,CAREFIRST,Commercial,false
+CareSource Medicaid,CARESOURCE_MCD,Medicaid,true
+Centene Medicaid Managed Care,CENTENE_MCD,Medicaid,true
+Cigna Healthcare,CIGNA_COMM,Commercial,false
+Cigna Medicare Advantage,CIGNA_MA,Medicare Advantage,false
+EmblemHealth,EMBLEM,Commercial,false
+Highmark Blue Cross Blue Shield,HIGHMARK,Commercial,false
+HealthNet Medicaid,HLTHNET_MCD,Medicaid,true
+HealthPartners Minnesota,HPN_MN,Commercial,false
+Humana Commercial,HUMANA_COMM,Commercial,false
+Humana Medicare Advantage,HUMANA_MA,Medicare Advantage,false
+Independence Blue Cross,IBX,Commercial,false
+Kaiser Permanente,KAISER,Commercial,false
+Magellan Medicaid,MAGELLAN_MCD,Medicaid,true
+Medicaid FFS State Plan,MEDICAID_FFS,Medicaid,false
+Medicare Part A,MEDICARE_A,Medicare,false
+Medicare Part B,MEDICARE_B,Medicare,false
+Medicare Railroad,MEDICARE_RR,Medicare,false
+Meridian Medicaid,MERIDIAN_MCD,Medicaid,true
+Molina Healthcare Commercial,MOLINA_COMM,Commercial,false
+Molina Medicaid Managed Care,MOLINA_MCD,Medicaid,true
+Peach State Health Plan,PEACHSTATE_MCD,Medicaid,true
+Regence BlueShield,REGENCE,Commercial,false
+Staywell Medicaid,STAYWELL_MCD,Medicaid,true
+Sunshine State Health Plan,SUNSHINE_MCD,Medicaid,true
+UnitedHealthcare,UHC_COMM,Commercial,false
+UnitedHealthcare Community Plan,UHC_COMMUNITY,Medicaid,true
+UnitedHealthcare Medicare Advantage,UHC_MA,Medicare Advantage,false
+Wellcare Medicare Advantage,WELLCARE_MA,Medicare Advantage,false
+Wellmark Blue Cross Blue Shield,WELLMARK,Commercial,false
+Wellpoint Medicaid Managed Care,WELLPOINT_MCD,Medicaid,true
